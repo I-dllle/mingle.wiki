@@ -1,4 +1,4 @@
-## 🏠 Pages
+## 🔗 Links
 [Home](Home)   
 
 [프로젝트 구조](https://github.com/I-dllle/mingle)   
