@@ -37,7 +37,8 @@
       - 경영진 / 관리자
          - 전체 통계 대시보드
          - 모든 콘텐츠/정산 열람 가능
-   - **회의실 예약**
+   - **회의실 예약**   
+
 .</br>   
 .</br>   
 .</br>   
@@ -48,20 +49,24 @@
 💜**공지사항(전체공지사항/회사소식/부서별공지사항), 회의실 예약**
 - '회사소식'은 와이어프레임을 참고하여 추가했습니다
    - '회의실 예약'도 사이드바 공통메뉴에 들어가도록 설정했습니다
-- [부서별] 별도 게시판메뉴(ex. sns컨텐츠, 보도자료, 이벤트)
+- [부서별] 별도 게시판메뉴(ex. sns컨텐츠, 보도자료, 이벤트)   
+
+.</br> 
 
 ## 🛢️Entity
-### `Post` 
+**`Post`**
 > 게시글 구성요소를 정의하는 클래스
-### `PostType` 
+
+**`PostType`**
 > 그래서 게시글이 어떤 부서의 어떤 탭에 매핑이 되어야 하는지 ‘게시판’을 정의하는 클래스
-### `PostMenu` (구 [Enum]'MenuType`)
+
+**`PostMenu` (구 [Enum] `MenuType`)**
 > 게시판 엔티티(게시판id, 게시판 코드(ex. notice), 이름(ex. 공지사항), 설명)
-### [Enum] `BusinessDocumentCategory` (구 [Enum]'Category`)
+
+**[Enum] `BusinessDocumentCategory` (구 [Enum] `Category`)**
 > ‘업무자료’ 게시판에서 나뉘는 각종 업무문서 카테고리
 
 .</br>   
-.</br> 
 
 ## Initializer
 프로젝트 실행 시, 초기 데이터를 삽입하는 구성요소입니다.  
@@ -74,27 +79,26 @@
 - 각종 게시판 이름과 설명 DB initializer (ex.  "PRESS_RELEASES", "보도자료", "콘텐츠팀/마케팅 - 보도자료 관리 게시판")
 
 .</br>   
-.</br> 
 
 ### 👥 사용자/조직 관련 초기화기
 **`DepartmentInitializer`**
-- 부서 정보 초기화 (예: Planning & A&R, Marketing & PR 등)
+> 부서 정보 초기화 (예: Planning & A&R, Marketing & PR 등)
 
 **`UserPositionSeeder`**
-- `PositionCode`에 따라 각 부서별 직책 세팅
+> `PositionCode`에 따라 각 부서별 직책 세팅
 
 **`AdminInitializer`**
-- `System Operations` 부서의 관리자 계정(`admin@admin.com`) 자동 생성
+> `System Operations` 부서의 관리자 계정(`admin@admin.com`) 자동 생성
 
 **`StaffInitializer` (dev 환경 전용)**
-- 대표 테스트 계정 `staff001` 고정 생성  
-- `staff002 ~ staff031`: 다양한 부서에 랜덤 스태프 유저 생성
+> 대표 테스트 계정 `staff001` 고정 생성  
+> `staff002 ~ staff031`: 다양한 부서에 랜덤 스태프 유저 생성
 
 **`ProductionUserSeeder` (prod 환경 전용)**
-- CSV 기반 대량 스태프 계정 생성 (파일: `resources/seed/staff_seed.csv`)
+> CSV 기반 대량 스태프 계정 생성 (파일: `resources/seed/staff_seed.csv`)
 
 **`SeederRunner`**
-- 전체 초기화 흐름을 제어 (실행 순서 보장)
+> 전체 초기화 흐름을 제어 (실행 순서 보장)
 1. `DepartmentInitializer`
 2. `UserPositionSeeder`
 3. `AdminInitializer`
