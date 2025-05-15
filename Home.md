@@ -52,6 +52,9 @@
 ### [Enum] `BusinessDocumentCategory` (구 [Enum]'Category`)
 > ‘업무자료’ 게시판에서 나뉘는 각종 업무문서 카테고리
 
+.</br>   
+.</br> 
+
 ## Initializer
 프로젝트 실행 시, 초기 데이터를 삽입하는 구성요소입니다.  
 기본 게시판, 부서/직책, 관리자/스태프 계정 등을 자동으로 생성합니다.   
